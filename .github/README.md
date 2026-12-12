@@ -14,6 +14,9 @@ Many of these settings come from:
 
 You can find a *user.js* file for **Linux** and for **Windows** on their respective directories.
 
+The `chrome` directory contains two `CSS` files you can use to restore a Firefox interface reminiscent of the 2021 "Proton" version if you dislike the 2026 `Nova` one.  
+*userChrome.css* modifies the Firefox interface, and *userContent.css* modifies its settings page.
+
 <br>
 
 ## Usage
@@ -29,6 +32,9 @@ Move the *user.js* file to your Firefox profile directory:
 - Type **about:support** in the URL bar and press **Enter**
 - On the *troubleshooting page*, locate and click the button to open your **profile directory**.
 - Place your *user.js* file in this directory.
+
+Follow the same procedure for the `CSS` files and place them in a `chrome` directory located within your profile folder (create it if necessary).
+Enable Firefox interface customization by uncommenting the user preference `toolkit.legacyUserProfileCustomizations.stylesheets` in your *user.js* file.
 
 Restart Firefox to apply the settings.
 

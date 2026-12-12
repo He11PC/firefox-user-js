@@ -1,0 +1,45 @@
+/*
+ * @file Firefox userChrome.css
+ * @author HellPC
+ * @date 2026.12.12
+ * @link https://github.com/He11PC/firefox-user-js
+ * @license MIT
+ *
+ * ---
+ *
+ * Place this file in the $userProfile/chrome directory to restore a Firefox interface reminiscent of the 2021 "Proton" version.
+ * userChrome.css modifies the Firefox interface.
+*/
+
+:root {
+    --border-radius-xsmall: 2px !important;
+    --border-radius-small: 2px !important;
+    --border-radius-medium: 2px !important;
+    --border-radius-large: 4px !important;
+    --border-radius-xlarge: 4px !important;
+
+    --button-border-radius: 4px !important;
+    --input-search-border-radius: 4px !important;
+    --panel-menuitem-border-radius: 4px !important;
+    --popup-border-radius: 4px !important;
+    --tab-border-radius: 4px !important;
+    --toolbarbutton-border-radius: 4px !important;
+
+    /* Blue accent color (cf. https://github.com/lokulin/firefox-de-nova) */
+    --color-accent-primary: light-dark(#0060df, #00ddff) !important;
+    --color-accent-primary-hover: light-dark(#0250bb, #80ebff) !important;
+    --color-accent-primary-active: light-dark(#054096, #aaf2ff) !important;
+    --color-accent-primary-selected: light-dark(#0060df, #00ddff) !important;
+    --color-accent-attention: light-dark(#2ac3a2, #54ffbd) !important;
+
+    --button-background-color: color-mix(in srgb, currentColor 7%, transparent) !important;
+    --button-background-color-hover: color-mix(in srgb, currentColor 14%, transparent) !important;
+    --button-background-color-active: color-mix(in srgb, currentColor 21%, transparent) !important;
+    --button-background-color-selected: color-mix(in srgb, currentColor 21%, transparent) !important;
+    --button-background-color-ghost: transparent !important;
+    --button-background-color-primary-disabled: color-mix(in srgb, var(--color-accent-primary) 40%, transparent) !important;
+}
+
+sidebar-tab-row {
+    border-radius: 4px !important;
+}

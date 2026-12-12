@@ -1,7 +1,7 @@
 /**
  * @file Firefox user.js - Linux
  * @author HellPC
- * @date 2026.09.30
+ * @date 2026.12.12
  * @link https://github.com/He11PC/firefox-user-js
  * @license MIT
  */
@@ -34,8 +34,8 @@ user_pref("dom.webnotifications.enabled", false);
 // Enable HDR on wayland if you want to try it
 //user_pref("gfx.color_management.hdr", true); // Can create glitches
 
-// Disable Nova interface
-//user_pref("browser.nova.enabled", false);
+// Allow interface customization via CSS files placed in the $userProfile/chrome directory
+//user_pref("toolkit.legacyUserProfileCustomizations.stylesheets", true);
 
 
 /** ------------ **/

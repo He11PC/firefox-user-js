@@ -1,7 +1,7 @@
 /**
  * @file Firefox user.js - Windows
  * @author HellPC
- * @date 2026.09.30
+ * @date 2026.12.12
  * @link https://github.com/He11PC/firefox-user-js
  * @license MIT
  */
@@ -31,8 +31,8 @@ user_pref("dom.webnotifications.enabled", false);
 // Disable AV1 codec if your video card can't decode it
 //user_pref("media.av1.enabled", false);
 
-// Disable Nova interface
-//user_pref("browser.nova.enabled", false);
+// Allow interface customization via CSS files placed in the $userProfile/chrome directory
+//user_pref("toolkit.legacyUserProfileCustomizations.stylesheets", true);
 
 
 /** ------------ **/
