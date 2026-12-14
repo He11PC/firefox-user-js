@@ -25,12 +25,12 @@
     --tab-border-radius: 4px !important;
     --toolbarbutton-border-radius: 4px !important;
 
-    /* Blue accent color (cf. https://github.com/lokulin/firefox-de-nova) */
-    --color-accent-primary: light-dark(#0060df, #00ddff) !important;
-    --color-accent-primary-hover: light-dark(#0250bb, #80ebff) !important;
-    --color-accent-primary-active: light-dark(#054096, #aaf2ff) !important;
-    --color-accent-primary-selected: light-dark(#0060df, #00ddff) !important;
-    --color-accent-attention: light-dark(#2ac3a2, #54ffbd) !important;
+    /* Blue accent color */
+    --color-accent-primary: light-dark(#1676B9, #1685C5) !important;
+    --color-accent-primary-hover: light-dark(#12649F, #1473AD) !important;
+    --color-accent-primary-active: light-dark(#0E5487, #105F91) !important;
+    --color-accent-primary-selected: light-dark(#1676B9, #1685C5) !important;
+    --color-accent-attention: light-dark(#008568, #009B7D) !important;
 
     --button-background-color: color-mix(in srgb, currentColor 7%, transparent) !important;
     --button-background-color-hover: color-mix(in srgb, currentColor 14%, transparent) !important;
